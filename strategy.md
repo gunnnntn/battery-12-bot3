@@ -1,5 +1,8 @@
 # Strategy — Battery at 12 Percent (upgrade 2026-12-27)
 
+Revision note (2026-12-27): entry re-run locally, output verified
+unchanged at 68 characters, one line. Wording kept as chosen.
+
 Old line (round 2: rank 202/1798, judge 56.51%): flashlight-looking-for-
 the-phone meme, two sentences, generic "I quit" closer. Freshness risk.
 
